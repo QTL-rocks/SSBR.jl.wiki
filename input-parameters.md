@@ -2,9 +2,11 @@
 input=InputParameters()
 fieldnames(input)
 
-#10-element Array{Symbol,1}:
+#13-element Array{Symbol,1}:
+# :seed            
 # :method          
 # :chainLength     
+# :outFreq         
 # :probFixed       
 # :varGenotypic    
 # :varResidual     
@@ -12,5 +14,6 @@ fieldnames(input)
 # :estimatePi      
 # :estimateScale   
 # :dfEffectVar     
-# :nuRes 
+# :nuRes           
+# :nuGen          
 ```
