@@ -5,7 +5,7 @@ Methods in the SSBR package:
 3. BayesB
 4. BayesC
 
-#Coming..
+Coming..
 5. ssGBLUP
 6. exact ssGBLUP
 7. APY ssGBLUP
